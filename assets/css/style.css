@@ -844,6 +844,7 @@ header img {
     align-items: center;
     box-shadow: 0 0 0 5px #091632da;
     background-color: transparent;
+    color: black;
 }
 
 .btn-enviar:hover {
